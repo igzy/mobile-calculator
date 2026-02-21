@@ -1,4 +1,7 @@
 {
   "name": "mobile_calculator",
-  "displayName": "mobile_calculator"
+  "displayName": "mobile_calculator",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-xxxxxxxxxxxxxxxx~yyyyyyyyyyyyyy"
+  }
 }
